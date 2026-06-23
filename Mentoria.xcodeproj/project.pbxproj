@@ -1,0 +1,599 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		549BDCC12FEA003B00D72A1A /* MentoriaCoreAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 549BDCC02FEA003B00D72A1A /* MentoriaCoreAnalytics */; };
+		549BDCC32FEA003B00D72A1A /* MentoriaCoreNetworking in Frameworks */ = {isa = PBXBuildFile; productRef = 549BDCC22FEA003B00D72A1A /* MentoriaCoreNetworking */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5456F3EF2FE17E9E006268A9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5456F3D92FE17E9A006268A9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5456F3E02FE17E9A006268A9;
+			remoteInfo = Mentoria;
+		};
+		5456F3F92FE17E9E006268A9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5456F3D92FE17E9A006268A9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5456F3E02FE17E9A006268A9;
+			remoteInfo = Mentoria;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5456F3E12FE17E9A006268A9 /* Mentoria.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mentoria.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5456F3EE2FE17E9E006268A9 /* MentoriaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MentoriaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5456F3F82FE17E9E006268A9 /* MentoriaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MentoriaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5456F3E32FE17E9A006268A9 /* Mentoria */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Mentoria;
+			sourceTree = "<group>";
+		};
+		5456F3F12FE17E9E006268A9 /* MentoriaTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MentoriaTests;
+			sourceTree = "<group>";
+		};
+		5456F3FB2FE17E9E006268A9 /* MentoriaUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MentoriaUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5456F3DE2FE17E9A006268A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				549BDCC32FEA003B00D72A1A /* MentoriaCoreNetworking in Frameworks */,
+				549BDCC12FEA003B00D72A1A /* MentoriaCoreAnalytics in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5456F3EB2FE17E9E006268A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5456F3F52FE17E9E006268A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5456F3D82FE17E9A006268A9 = {
+			isa = PBXGroup;
+			children = (
+				5456F3E32FE17E9A006268A9 /* Mentoria */,
+				5456F3F12FE17E9E006268A9 /* MentoriaTests */,
+				5456F3FB2FE17E9E006268A9 /* MentoriaUITests */,
+				54F65BF22FE9DE2F006DA4AF /* Frameworks */,
+				5456F3E22FE17E9A006268A9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5456F3E22FE17E9A006268A9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5456F3E12FE17E9A006268A9 /* Mentoria.app */,
+				5456F3EE2FE17E9E006268A9 /* MentoriaTests.xctest */,
+				5456F3F82FE17E9E006268A9 /* MentoriaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		54F65BF22FE9DE2F006DA4AF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5456F3E02FE17E9A006268A9 /* Mentoria */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5456F4022FE17E9E006268A9 /* Build configuration list for PBXNativeTarget "Mentoria" */;
+			buildPhases = (
+				5456F3DD2FE17E9A006268A9 /* Sources */,
+				5456F3DE2FE17E9A006268A9 /* Frameworks */,
+				5456F3DF2FE17E9A006268A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5456F3E32FE17E9A006268A9 /* Mentoria */,
+			);
+			name = Mentoria;
+			packageProductDependencies = (
+				549BDCC02FEA003B00D72A1A /* MentoriaCoreAnalytics */,
+				549BDCC22FEA003B00D72A1A /* MentoriaCoreNetworking */,
+			);
+			productName = Mentoria;
+			productReference = 5456F3E12FE17E9A006268A9 /* Mentoria.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5456F3ED2FE17E9E006268A9 /* MentoriaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5456F4052FE17E9E006268A9 /* Build configuration list for PBXNativeTarget "MentoriaTests" */;
+			buildPhases = (
+				5456F3EA2FE17E9E006268A9 /* Sources */,
+				5456F3EB2FE17E9E006268A9 /* Frameworks */,
+				5456F3EC2FE17E9E006268A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5456F3F02FE17E9E006268A9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5456F3F12FE17E9E006268A9 /* MentoriaTests */,
+			);
+			name = MentoriaTests;
+			packageProductDependencies = (
+			);
+			productName = MentoriaTests;
+			productReference = 5456F3EE2FE17E9E006268A9 /* MentoriaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5456F3F72FE17E9E006268A9 /* MentoriaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5456F4082FE17E9E006268A9 /* Build configuration list for PBXNativeTarget "MentoriaUITests" */;
+			buildPhases = (
+				5456F3F42FE17E9E006268A9 /* Sources */,
+				5456F3F52FE17E9E006268A9 /* Frameworks */,
+				5456F3F62FE17E9E006268A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5456F3FA2FE17E9E006268A9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5456F3FB2FE17E9E006268A9 /* MentoriaUITests */,
+			);
+			name = MentoriaUITests;
+			packageProductDependencies = (
+			);
+			productName = MentoriaUITests;
+			productReference = 5456F3F82FE17E9E006268A9 /* MentoriaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5456F3D92FE17E9A006268A9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					5456F3E02FE17E9A006268A9 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					5456F3ED2FE17E9E006268A9 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 5456F3E02FE17E9A006268A9;
+					};
+					5456F3F72FE17E9E006268A9 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 5456F3E02FE17E9A006268A9;
+					};
+				};
+			};
+			buildConfigurationList = 5456F3DC2FE17E9A006268A9 /* Build configuration list for PBXProject "Mentoria" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5456F3D82FE17E9A006268A9;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				549BDCBF2FEA002C00D72A1A /* XCRemoteSwiftPackageReference "mentoria-core" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5456F3E22FE17E9A006268A9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5456F3E02FE17E9A006268A9 /* Mentoria */,
+				5456F3ED2FE17E9E006268A9 /* MentoriaTests */,
+				5456F3F72FE17E9E006268A9 /* MentoriaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5456F3DF2FE17E9A006268A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5456F3EC2FE17E9E006268A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5456F3F62FE17E9E006268A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5456F3DD2FE17E9A006268A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5456F3EA2FE17E9E006268A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5456F3F42FE17E9E006268A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5456F3F02FE17E9E006268A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5456F3E02FE17E9A006268A9 /* Mentoria */;
+			targetProxy = 5456F3EF2FE17E9E006268A9 /* PBXContainerItemProxy */;
+		};
+		5456F3FA2FE17E9E006268A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5456F3E02FE17E9A006268A9 /* Mentoria */;
+			targetProxy = 5456F3F92FE17E9E006268A9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5456F4002FE17E9E006268A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5456F4012FE17E9E006268A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5456F4032FE17E9E006268A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = makoto.Mentoria;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5456F4042FE17E9E006268A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = makoto.Mentoria;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5456F4062FE17E9E006268A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = makoto.MentoriaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mentoria.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mentoria";
+			};
+			name = Debug;
+		};
+		5456F4072FE17E9E006268A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = makoto.MentoriaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mentoria.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mentoria";
+			};
+			name = Release;
+		};
+		5456F4092FE17E9E006268A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = makoto.MentoriaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Mentoria;
+			};
+			name = Debug;
+		};
+		5456F40A2FE17E9E006268A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = makoto.MentoriaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Mentoria;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5456F3DC2FE17E9A006268A9 /* Build configuration list for PBXProject "Mentoria" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5456F4002FE17E9E006268A9 /* Debug */,
+				5456F4012FE17E9E006268A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5456F4022FE17E9E006268A9 /* Build configuration list for PBXNativeTarget "Mentoria" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5456F4032FE17E9E006268A9 /* Debug */,
+				5456F4042FE17E9E006268A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5456F4052FE17E9E006268A9 /* Build configuration list for PBXNativeTarget "MentoriaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5456F4062FE17E9E006268A9 /* Debug */,
+				5456F4072FE17E9E006268A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5456F4082FE17E9E006268A9 /* Build configuration list for PBXNativeTarget "MentoriaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5456F4092FE17E9E006268A9 /* Debug */,
+				5456F40A2FE17E9E006268A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		549BDCBF2FEA002C00D72A1A /* XCRemoteSwiftPackageReference "mentoria-core" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Magrotop/mentoria-core.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		549BDCC02FEA003B00D72A1A /* MentoriaCoreAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 549BDCBF2FEA002C00D72A1A /* XCRemoteSwiftPackageReference "mentoria-core" */;
+			productName = MentoriaCoreAnalytics;
+		};
+		549BDCC22FEA003B00D72A1A /* MentoriaCoreNetworking */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 549BDCBF2FEA002C00D72A1A /* XCRemoteSwiftPackageReference "mentoria-core" */;
+			productName = MentoriaCoreNetworking;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5456F3D92FE17E9A006268A9 /* Project object */;
+}
