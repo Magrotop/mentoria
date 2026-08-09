@@ -6,16 +6,23 @@
 //
 
 import SwiftUI
-import TargetNetworking
-import TargetAnalytics
+import TargetCells
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Analytics()
-            Networking()
+        NavigationStack {
+            List {
+                CellV0()
+                CellV0()
+                CellV0()
+                    .listRowSeparator(.hidden)
+            }
+            .listRowSeparator(.hidden)
+            .listStyle(.grouped)
+            .scrollContentBackground(.hidden)
+            .background(Color.clear)
+            .navigationTitle("Rick And Morty")
         }
-        .padding()
     }
 }
 

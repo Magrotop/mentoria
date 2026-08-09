@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		549BDCC12FEA003B00D72A1A /* MentoriaCoreAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 549BDCC02FEA003B00D72A1A /* MentoriaCoreAnalytics */; };
 		549BDCC32FEA003B00D72A1A /* MentoriaCoreNetworking in Frameworks */ = {isa = PBXBuildFile; productRef = 549BDCC22FEA003B00D72A1A /* MentoriaCoreNetworking */; };
+		54E63205302935B3006FC667 /* MentoriaDSCells in Frameworks */ = {isa = PBXBuildFile; productRef = 54E63204302935B3006FC667 /* MentoriaDSCells */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -58,6 +59,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				549BDCC32FEA003B00D72A1A /* MentoriaCoreNetworking in Frameworks */,
+				54E63205302935B3006FC667 /* MentoriaDSCells in Frameworks */,
 				549BDCC12FEA003B00D72A1A /* MentoriaCoreAnalytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -129,6 +131,7 @@
 			packageProductDependencies = (
 				549BDCC02FEA003B00D72A1A /* MentoriaCoreAnalytics */,
 				549BDCC22FEA003B00D72A1A /* MentoriaCoreNetworking */,
+				54E63204302935B3006FC667 /* MentoriaDSCells */,
 			);
 			productName = Mentoria;
 			productReference = 5456F3E12FE17E9A006268A9 /* Mentoria.app */;
@@ -214,6 +217,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				549BDCBF2FEA002C00D72A1A /* XCRemoteSwiftPackageReference "mentoria-core" */,
+				54E6320330293547006FC667 /* XCRemoteSwiftPackageReference "mentoria-ds" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5456F3E22FE17E9A006268A9 /* Products */;
@@ -415,6 +419,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 556A4LG5JU;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -442,6 +447,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 556A4LG5JU;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -580,6 +586,14 @@
 				version = 1.0.0;
 			};
 		};
+		54E6320330293547006FC667 /* XCRemoteSwiftPackageReference "mentoria-ds" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Magrotop/mentoria-ds.git";
+			requirement = {
+				branch = develop;
+				kind = branch;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -592,6 +606,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 549BDCBF2FEA002C00D72A1A /* XCRemoteSwiftPackageReference "mentoria-core" */;
 			productName = MentoriaCoreNetworking;
+		};
+		54E63204302935B3006FC667 /* MentoriaDSCells */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 54E6320330293547006FC667 /* XCRemoteSwiftPackageReference "mentoria-ds" */;
+			productName = MentoriaDSCells;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
