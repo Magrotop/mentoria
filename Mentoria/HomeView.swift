@@ -12,7 +12,7 @@ struct ContentView: View {
     var body: some View {
         NavigationStack {
             List {
-                CellV0()
+                LoadingCellV0()
                 CellV0()
                 CellV0()
                     .listRowSeparator(.hidden)

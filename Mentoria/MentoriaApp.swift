@@ -11,7 +11,8 @@ import SwiftUI
 struct MentoriaApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
+                .environment(HomeModel())
         }
     }
 }
